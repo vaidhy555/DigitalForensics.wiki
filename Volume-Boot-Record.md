@@ -1,1 +1,1 @@
-# In development
+Volume Boot Record located in the first sector of the partition
