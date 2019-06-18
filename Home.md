@@ -1,4 +1,4 @@
-Welcome to the Digital Forensics wiki!
+## Welcome to the Digital Forensics wiki!
 
 **NOTE: Currently supports automated parsing of Master Boot Record, Directory Entry (FAT) and Volume Boot Record(FAT12/16/32)**
 
