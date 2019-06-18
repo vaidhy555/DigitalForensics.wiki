@@ -1,0 +1,1 @@
+Volume Boot Record located in the first sector of the partition provides information about the type of file system initialized in the partition, partition size, sectors per cluster, bytes per sector, volume label, and root directory entries/location.
