@@ -1,6 +1,6 @@
 ## Welcome to the Digital Forensics wiki!
 
-**NOTE: Currently supports automated parsing of Master Boot Record, Directory Entry (FAT) and Volume Boot Record(FAT12/16/32)**
+**NOTE: Currently supports automated parsing of Master Boot Record, Directory Entry (FAT) and Volume Boot Record(FAT12/FAT16/FAT32/NTFS)**
 
 Windows Forensic Parser is a stand-alone tool developed with a motive to save the Forensic Examiners from the pain of manual parsing. This tool supports the automated parsing of files containing information about Master Boot Record, Directory Entries and Volume Boot Record.
 
@@ -11,7 +11,9 @@ Analysis of MBR, VBR and Directory Entry is an indispensable process for any for
 * The information obtained by parsing VBR can be helpful in locating 'Root Directory Entries' and 'File Allocation Table'.
 * The analysis of Directory Entries provides information regarding file metadata including name, size, starting cluster address and so on.
 
+### NTFS FILE SYSTEMS
+* The analysis of the first sector of the partition (VBR) provides information about the 'File System' of the partition, partition size, sectors per cluster, bytes per sector, volume serial number, Master File Table location and size of MFT record.
 
-**Support for Volume Boot Record for NTFS and MFT is under development**
+**Support for V MFT is under development**
 
 Do provide feedback regarding issues or improvements.
