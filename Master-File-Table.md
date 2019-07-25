@@ -4,4 +4,5 @@ entries by themselves are very simple. They are 1 KB in size, but only the first
 a defined purpose. The remaining bytes store attributes, which are small data structures that
 have a very specific purpose. For example, one attribute is used to store the file's name, and
 another is used to store the file's content.
+
 This tool supports parsing of Standard Information (SI) attribute which provides information regarding timestamps, File Name (FN) attribute which provides information regarding file name and Data attribute which provides information regarding file size and its contents.
