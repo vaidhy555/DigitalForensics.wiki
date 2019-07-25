@@ -1,6 +1,6 @@
 ## Welcome to the Digital Forensics wiki!
 
-**NOTE: Currently supports automated parsing of Master Boot Record, Directory Entry (FAT) and Volume Boot Record(FAT12/FAT16/FAT32/NTFS)**
+**NOTE: Currently supports automated parsing of Master Boot Record, Directory Entry (FAT), Volume Boot Record(FAT12/FAT16/FAT32/NTFS) and Master File Table (SI, FN and Data attributes)**
 
 Windows Forensic Parser is a stand-alone tool developed with a motive to save the Forensic Examiners from the pain of manual parsing. This tool supports the automated parsing of files containing information about Master Boot Record, Directory Entries and Volume Boot Record.
 
