@@ -13,5 +13,6 @@ Analysis of MBR, VBR and Directory Entry is an indispensable process for any for
 
 ### NTFS FILE SYSTEMS
 * The analysis of the first sector of the partition (VBR) provides information about the 'File System' of the partition, partition size, sectors per cluster, bytes per sector, volume serial number, Master File Table location and size of MFT record.
+* Analysis of records in Master File Table (MFT) provides information about file metadata and displays file contents if it is a resident file or gives locations of the cluster if it is a non-resident file.
 
 Do provide feedback regarding issues or improvements.
