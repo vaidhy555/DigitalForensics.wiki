@@ -1,4 +1,4 @@
-The Master File Table (MFT) is the heart of NTFS because it contains the information about
+The Master File Table (MFT) is the heart of NTFS because it contains information about
 all files and directories. Every file and directory has at least one entry in the table, and the
 entries by themselves are very simple. They are 1 KB in size, but only the first 42 bytes have
 a defined purpose. The remaining bytes store attributes, which are small data structures that
